@@ -61,4 +61,4 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
-gem "rails_validation_api", "~> 1.2.3"
+gem "rails_validation_api", "~> 1.3.2"
